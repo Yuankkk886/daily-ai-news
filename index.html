@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>每日国际 AI 新闻</title>
+  <meta name="description" content="每日整理国际 AI 领域重要新闻：模型、产品、研究、芯片与算力，附来源链接。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>每日国际 AI 新闻</h1>
+    <p class="subtitle">模型、产品、研究、芯片与算力。来源多样，交叉核对，未验证的宣称会标注。</p>
+    <nav class="date-nav" aria-label="期次切换">
+      <button id="prev-btn" type="button">← 上一期</button>
+      <label>
+        <span class="visually-hidden">选择日期</span>
+        <select id="date-select"></select>
+      </label>
+      <button id="next-btn" type="button">下一期 →</button>
+    </nav>
+  </header>
+
+  <main id="app" aria-live="polite">
+    <p class="status" id="status">正在加载简报…</p>
+
+    <section id="briefing" hidden>
+      <h2 id="briefing-date"></h2>
+
+      <section class="panel" aria-labelledby="highlights-title">
+        <h3 id="highlights-title">今日要点</h3>
+        <p id="highlights"></p>
+      </section>
+
+      <section class="panel focus" id="focus-panel" aria-labelledby="focus-title">
+        <h3 id="focus-title">今日最值得关注</h3>
+        <p id="focus"></p>
+      </section>
+
+      <div class="filters" id="filters" role="group" aria-label="按分类筛选"></div>
+
+      <section class="cards" id="cards" aria-label="新闻列表"></section>
+      <p class="status" id="empty" hidden>这个分类下本期没有新闻。</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>数据在 <code>data/briefings.json</code>，由脚本或 GitHub Actions 每日更新。新闻版权归原来源所有。</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
