@@ -1,0 +1,109 @@
+{
+  "briefings": [
+    {
+      "date": "2026-12-29",
+      "focus": "今日最值得关注：中国《人工智能法（草案）》初次审议。它是6章81条的基础性立法框架，提出分级分类治理和关键人工智能特别规定，但目前公开信息仍以官方摘要为主，草案全文、分类标准与处罚细则尚待确认，不能把框架当作已生效规则。",
+      "highlights": "过去约24小时的主线是规则与算力同时收紧：中国人工智能法草案进入初次审议，美国AI芯片出口管制法案预计在总统不签署情况下于1月1日成为法律，新加坡则就576台含英伟达芯片服务器提起刑事指控。产品侧，Kimi K3.2 Flash API正式开放；研究侧，Senior SWE-bench提示，含糊需求下编码智能体的综合得分仍明显低于单纯功能正确率。",
+      "items": [
+        {
+          "category": "政策法规",
+          "sourceUrl": "https://www.news.cn/20261228/f895464153e04f6c82c9b9446caace8a/c.html",
+          "summary": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议，共6章81条，覆盖发展、治理、国际合作与法律责任，并提出分级分类治理和关键人工智能特别规定。",
+          "title": "中国人工智能法草案提请全国人大常委会初次审议",
+          "whyItMatters": "这可能把现有分散规则整合到基础性法律框架下，直接影响模型、智能体和行业应用的合规设计；但现阶段只是初审，公开摘要未给出分类阈值和具体处罚，后续全文与审议进展才是关键。"
+        },
+        {
+          "category": "芯片与算力",
+          "sourceUrl": "https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026",
+          "summary": "特朗普12月27日表示不会签署《2026年出口管制现代化法案》（S.6088），但也不会否决；法律分析认为其预计于2027年1月1日成为法律，内容包括先进AI芯片许可、远程云端算力访问限制和芯片防转运机制。",
+          "title": "美国AI芯片出口管制法案预计1月1日无总统签署成为法律",
+          "whyItMatters": "若按预期生效，限制将从行政规则上升为成文法，并覆盖云端远程使用，韩国、日本、荷兰等盟友的设备管制协调也会受影响。需注意：截至本期整理时，这仍是预计生效，尚非已公布的生效事实。"
+        },
+        {
+          "category": "模型与产品",
+          "sourceUrl": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+          "summary": "月之暗面12月28日将Kimi K3.2 Flash挂上开放平台API，模型ID为kimi-k3-2-flash，支持文本、图像和视频输入及1,048,576 token上下文；中国平台价格为输入2元、输出8元/百万token，缓存命中输入0.04元。",
+          "title": "Kimi K3.2 Flash API正式开放，1M上下文统一计价",
+          "whyItMatters": "这是可直接接入的高频低成本选项，五档推理强度便于在延迟与质量间调节。限制也要看清：思考模式始终开启，承诺的开源权重截至12月28日尚未发布，效果仍需在自有任务上复测。"
+        },
+        {
+          "category": "研究",
+          "sourceUrl": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+          "summary": "12月28日报道的Senior SWE-bench用更接近真实工作的简短需求测试18个模型的46种配置；补充设计与诊断提示后，功能正确率平均提高24.6个百分点，但代码质量只提高2.3点，综合最高分为34.6%。",
+          "title": "Senior SWE-bench：需求越含糊，编码智能体越容易只做到“能跑”",
+          "whyItMatters": "对写代码的直接启示是把验收标准、项目规范和诊断线索写进任务，而不是只加推理强度。证据边界：论文12月21日已提交arXiv，代码质量由两个AI模型评判，作者也承认主观性，结果不宜当作绝对排名。"
+        },
+        {
+          "category": "模型与研究",
+          "sourceUrl": "https://llmc.nii.ac.jp/topics/20261228/",
+          "summary": "日本国立信息学研究所LLMC于12月28日公开首个学术领域专用模型，8B规模、支持日英双语和65,536 token上下文；团队自报在11项学术评测组成的SciBench v1.1上平均64.9分。",
+          "title": "日本国立信息学研究所公开学术专用模型sci-llm-jp-4-8b-thinking",
+          "whyItMatters": "它为科学计算、文献辅助和研究型编码提供了一个可本地部署的开放权重选项。官方同时说明安全基准尚未完成、长推理可能截断或重复，文献引用仍需检索工具和人工核对。"
+        },
+        {
+          "category": "芯片与算力",
+          "sourceUrl": "https://n.news.naver.com/mnews/article/015/0005370535?sid=101",
+          "summary": "韩国经济新闻12月28日援引业界消息称，SK海力士已将3D堆叠DRAM命名为sHBM，并在清州P&T6封装厂布置验证设备，目标是2027年推出样品；三星和美光的对应路线分别称zHBM与vHBM。",
+          "title": "韩媒称SK海力士推进sHBM，计划2027年推出3D堆叠DRAM样品",
+          "whyItMatters": "把DRAM直接堆到计算芯片上有望大幅增加数据通道，但散热、良率和封装成本仍是未解问题。当前属于媒体援引业界消息，SK海力士尚未公开规格，商用时间约2030年也只是业界预期。"
+        },
+        {
+          "category": "治理",
+          "sourceUrl": "https://www.yna.co.kr/view/AKR20261228027100530",
+          "summary": "韩国个人信息保护委员会12月28日发布《智能体AI个人信息处理指南》，明确智能体自主处理个人信息时，服务商原则上承担法律义务；同时要求最小权限、执行记录，以及用户可查看、修改和删除智能体记忆。",
+          "title": "韩国发布智能体AI个人信息处理指南：责任原则上归服务商",
+          "whyItMatters": "这给预约、购物和办公智能体的产品设计提供了较具体的责任划分：低风险任务可自主执行，删除、对外发送等不可逆操作应先经人工确认。指南也适用于向韩国用户提供服务的海外企业。"
+        },
+        {
+          "category": "芯片与执法",
+          "sourceUrl": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+          "summary": "新加坡检方12月28日以涉嫌处理犯罪所得为由起诉云服务商Megaspeed，指其与Aperia International共谋转移576台含英伟达H800芯片的服务器，总值约1.618亿美元；案件延至2027年2月22日再审。",
+          "title": "新加坡就576台含英伟达芯片服务器起诉Megaspeed",
+          "whyItMatters": "这是芯片转运执法从出口管制扩展到刑事与资金链条的信号，云服务商的客户审查和服务器来源证明会更重要。需要区分：目前是指控，尚未定罪，且新加坡指控本身并非美国出口管制罪名。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "focus": "DeepSeek Harness 的辅助模型分工，与主代理调动其他模型协作的方向一致。",
+      "highlights": "英伟达进军前沿模型、SK 海力士 HBM4E 量产、DeepSeek 工具更新、Gemini 安全护栏、OpenAI 数学宣称待验证。",
+      "items": [
+        {
+          "category": "公司",
+          "sourceUrl": "https://ai.info/daily/2026-12-28",
+          "summary": "黄仁勋表示英伟达计划打造接近领先通用系统的开放模型，再让合作伙伴针对专门任务做适配。",
+          "title": "英伟达要做前沿 AI 模型公司",
+          "whyItMatters": "芯片巨头亲自下场做模型，开放模型生态竞争加剧。"
+        },
+        {
+          "category": "芯片",
+          "sourceUrl": "https://ai.info/daily/2026-12-28",
+          "summary": "32GB、八层堆叠的 HBM4E 内存开始量产。",
+          "title": "SK 海力士提前量产 HBM4E",
+          "whyItMatters": "高带宽内存是 AI 服务器算力的关键部件，供给提前有助于缓解算力瓶颈。"
+        },
+        {
+          "category": "产品",
+          "sourceUrl": "https://ai.info/daily/2026-12-28",
+          "summary": "Search API 可用文字或参考图片搜图；Harness 候选版增加历史会话全文搜索，并能为辅助任务选择不同轻量模型。",
+          "title": "DeepSeek Search API 与 Harness 更新",
+          "whyItMatters": "多模型分工协作正在成为智能体工具的标配。"
+        },
+        {
+          "category": "安全",
+          "sourceUrl": "https://signal.aihes.dev/news/2026-12-28/",
+          "summary": "新政策禁止利用前沿 Gemini 模型削弱主流加密体系，护栏已部署到 Carbon 和 Neon 模型。",
+          "title": "Google DeepMind 给 Gemini 加密码分析护栏",
+          "whyItMatters": "前沿模型能力触及密码学安全，厂商开始做专项防护。"
+        },
+        {
+          "category": "研究",
+          "sourceUrl": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26312",
+          "summary": "千禧年数学难题之一，但独立验证尚未完成，应标注为待验证宣称。",
+          "title": "OpenAI 声称 AI 证明更强版本 BSD 猜想",
+          "whyItMatters": "若属实，AI 自主研究能力再进一步。"
+        }
+      ]
+    }
+  ]
+}
